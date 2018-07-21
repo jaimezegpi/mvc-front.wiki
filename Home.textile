@@ -30,7 +30,7 @@
 			<p class="content_text">This is the Language Folder</p>
 			</li>
 			<li>index.php</li>
-			<li>setup.php<p class="content_text">This is the most important file. here you can mosd the "theme" folder for  your custom develop.</p></li>
+			<li>setup.php<p class="content_text">This is the most important file. here you can mod the "theme" folder for  your custom develop.</p></li>
 			<li>.htaccess<p class="content_text">Very usefull here you found security configuraction for your server.</p></li>
 		</ul>
 		<p class="allign_right"><a href="#index">GO 2 INDEX</a></p>
